@@ -1,0 +1,204 @@
+/* ===============================
+   Global Reset & Page Layout
+================================*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  background: linear-gradient(to bottom right, #f9f9f9, #e3e9ff);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ===============================
+   Header & Navigation
+================================*/
+header {
+  background: linear-gradient(90deg, #004aad, #0078ff);
+  color: #fff;
+  padding: 20px 0;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+header h1 {
+  margin-bottom: 10px;
+  font-size: 2rem;
+  letter-spacing: 1px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  background-color: white;
+  color: #004aad;
+  transform: scale(1.05);
+}
+
+/* ===============================
+   Main Content Area
+================================*/
+main {
+  flex: 1;
+  width: 90%;
+  max-width: 1200px;
+  background: white;
+  margin: 30px auto;
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 0.8s ease;
+}
+
+main h2 {
+  color: #004aad;
+  margin-bottom: 20px;
+  border-left: 5px solid #004aad;
+  padding-left: 10px;
+}
+
+main p, main ul, main blockquote {
+  font-size: 1.05rem;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+main ul {
+  list-style: disc;
+  margin-left: 25px;
+}
+
+/* ===============================
+   Form Styling (Contact Page)
+================================*/
+form {
+  max-width: 700px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+label {
+  font-weight: 600;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: #004aad;
+  box-shadow: 0 0 8px rgba(0, 74, 173, 0.3);
+  outline: none;
+}
+
+input[type="submit"] {
+  width: fit-content;
+  background-color: #004aad;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  align-self: flex-start;
+}
+
+input[type="submit"]:hover {
+  background-color: #006aff;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   Testimonials Page
+================================*/
+blockquote {
+  border-left: 5px solid #004aad;
+  padding-left: 15px;
+  font-style: italic;
+  color: #555;
+  background: #f8faff;
+  margin: 15px 0;
+}
+
+/* ===============================
+   Footer
+================================*/
+footer {
+  background: #222;
+  color: #fff;
+  text-align: center;
+  padding: 15px 0;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* ===============================
+   Animations
+================================*/
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ===============================
+   Responsive Design
+================================*/
+@media (max-width: 768px) {
+  header h1 {
+    font-size: 1.6rem;
+  }
+
+  main {
+    padding: 25px;
+  }
+
+  nav a {
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  input, textarea, select {
+    width: 100%;
+  }
+}
